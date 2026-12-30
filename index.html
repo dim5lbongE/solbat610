@@ -1,4 +1,4 @@
-<!doctype html><html lang=ko><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1,user-scalable=no,viewport-fit=cover"><title>6학년 10반 • 우리 교실 4.1</title>
+<!doctype html><html lang=ko><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1,user-scalable=no,viewport-fit=cover"><title>6학년 10반</title>
 <style>
 #power{position:fixed;bottom:94px;left:50%;transform:translateX(-50%);background:#162727ee;color:white;box-shadow:0 1px 0 #ffffff33 inset;padding:12px 18px;border-radius:14px;white-space:nowrap}body:has(#power:not([hidden])) footer{display:none}
 @media(max-width:820px){nav{display:grid;grid-template-columns:repeat(4,auto);bottom:12px;gap:2px}nav button{padding:8px 9px;font-size:12px}#power,#slider{bottom:106px}#pad{left:10px;bottom:150px}footer{bottom:110px}}
@@ -28,7 +28,7 @@ body:has(nav.open) #power,body:has(nav.open) #hint{display:none}
 @media(max-height:470px){#pad{--size:106px;bottom:calc(28px + env(safe-area-inset-bottom))}nav.open{grid-template-columns:repeat(4,1fr);width:min(425px,67vw)}#hint{top:18px;left:calc(12px + env(safe-area-inset-left));transform:none;font-size:11px}}
 @media(max-width:460px){aside{left:10px;right:10px;justify-content:space-around}nav.open{bottom:calc(195px + env(safe-area-inset-bottom));left:50%;right:auto;transform:translateX(-50%);width:min(308px,88vw)}}
 @media(max-width:340px){aside button{font-size:12px;padding:7px}#pad{left:12px;--size:98px}}
-</style><body><img id="photo" hidden><input hidden id="slider" aria-label="왼쪽은 사진, 오른쪽은 3D" type="range" min="0" max="100" value="50"><header><b>6학년 10반</b>24석</header><aside><button id="compare">원본 비교</button><button id="mode">고화질</button><button id="fx">효과 켬</button><button id="full">전체 화면</button></aside>
+</style><body><img id="photo" hidden><input hidden id="slider" aria-label="왼쪽은 사진, 오른쪽은 3D" type="range" min="0" max="100" value="50"><header>6학년 10반</header><aside><button id="compare">원본 비교</button><button id="mode">고화질</button><button id="fx">효과 켬</button><button id="full">전체 화면</button></aside>
 <nav id="angles"><button>칠판</button><button>내 자리</button><button>게시판</button><button>교실 전경</button><button>책상</button><button>거울·우산</button><button>창가 공청기</button><button>문 옆 공청기</button></nav><button hidden id="power"></button>
 <footer>WASD 이동　·　드래그로 둘러보기　·　휠 확대　·　H 메뉴 숨기기</footer><button id="views" aria-controls="angles" aria-expanded="false">시점 선택 ▴</button><div id="hint">왼쪽 스틱으로 이동 · 화면을 밀어 둘러보기</div><div id="pad" role="group" aria-label="이동 조이스틱"><svg viewBox="0 0 100 100" aria-hidden="true"><path d="M44 15L50 9L56 15M44 85L50 91L56 85M15 44L9 50L15 56M85 44L91 50L85 56" fill="none" stroke="white" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg><i></i></div>
 <script>
